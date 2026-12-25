@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>HealthPulse — Product Design Case Study</title>
+    <meta
+      name="claude:search"
+      content="A SaaS-style product design case study for HealthPulse, a family healthcare mobile app. Dark gradient hero, stats bar, bento feature grid and design-thinking sections covering doctor consults, multi-patient lab booking, pharmacy and wellness games, with screen galleries. Looks like a modern startup landing page."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="healthpulse.css" />
+    <link rel="icon" href="favicon.ico" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a
+          href="index.html?category=case-studies#work"
+          class="back"
+          style="font-weight: 700; color: var(--ink)"
+          >&larr; Portfolio</a
+        ><b>HealthPulse</b><a href="#research">Research</a><a href="#problem">Problem</a
+        ><a href="#solution">Ideas</a><a href="#ps">Problem → Solution</a><a href="#product">Product</a
+        ><a href="#test">Testing</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="wrap">
+        <span class="pill">Product Design Case Study · Mobile · 2026</span>
+        <h1>One app for your whole family’s health.</h1>
+        <p>
+          Doctor consults, home lab tests, medicines and daily wellness — designed for the person who manages
+          care for everyone at home.
+        </p>
+        <div class="phones">
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-01.jpg" alt="Home dashboard" />
+              <figcaption>Home dashboard</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-02.jpg" alt="Lab Test Report Detail" />
+              <figcaption>Lab Test Report Detail</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-03.jpg" alt="Doctor Profile & Slot Selection" />
+              <figcaption>Doctor Profile & Slot Selection</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div><b>29</b><span>High-fidelity screens</span></div>
+        <div><b>4</b><span>Product modules</span></div>
+        <div><b>1 cart</b><span>Many family members</span></div>
+        <div><b>UX/UI</b><span>Designer</span></div>
+      </div>
+
+      <section id="research">
+        <div class="eyebrow">01 · Empathize</div>
+        <h2>Who we designed for</h2>
+        <p class="sub">The real user isn’t the patient — it’s the family health manager.</p>
+        <div class="bento">
+          <div class="card big">
+            <div class="ic">👩</div>
+            <h3>Sarah, 34 — Family health manager</h3>
+            <p>
+              Works full-time. Books her daughter’s check-ups and her parents’ blood tests. Juggles 3–4 apps
+              and saves reports in WhatsApp.
+            </p>
+          </div>
+          <div class="card">
+            <div class="ic">👴</div>
+            <h3>Robert, 65</h3>
+            <p>Regular tests and medicines. Finds apps confusing and lab numbers scary.</p>
+          </div>
+          <div class="card">
+            <div class="ic">💬</div>
+            <h3>Says</h3>
+            <p>“I type the same address every single time.”</p>
+          </div>
+          <div class="card">
+            <div class="ic">💭</div>
+            <h3>Thinks</h3>
+            <p>“Is this report normal? Should I worry?”</p>
+          </div>
+          <div class="card">
+            <div class="ic">😟</div>
+            <h3>Feels</h3>
+            <p>Stressed, short on time, unsure about cost.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem">
+        <div class="eyebrow">02 · Define</div>
+        <h2>The problem</h2>
+        <p class="quote">
+          Busy caregivers need one simple place to manage health for everyone at home — today it’s split
+          across apps, full of repeated steps and confusing reports.
+        </p>
+        <div class="bento">
+          <div class="card"><h3>HMW book for the whole family at once?</h3></div>
+          <div class="card"><h3>HMW make a consult feel quick and trusted?</h3></div>
+          <div class="card"><h3>HMW explain reports in plain language?</h3></div>
+          <div class="card"><h3>HMW bring users back when they’re healthy?</h3></div>
+        </div>
+      </section>
+
+      <section id="solution">
+        <div class="eyebrow">03 · Ideate</div>
+        <h2>Four ideas that shaped the product</h2>
+        <div class="bento">
+          <div class="card big">
+            <div class="ic">🛒</div>
+            <h3>One cart, many patients</h3>
+            <p>Tick family members per test. One slot, one address, one payment for everyone.</p>
+          </div>
+          <div class="card">
+            <div class="ic">👨‍👩‍👧</div>
+            <h3>Family profiles</h3>
+            <p>Add once, reuse everywhere.</p>
+          </div>
+          <div class="card">
+            <div class="ic">✨</div>
+            <h3>AI report summary</h3>
+            <p>Plain words, colour ranges, “Consult doctor” next step.</p>
+          </div>
+          <div class="card big">
+            <div class="ic">🎮</div>
+            <h3>Play & Wellness</h3>
+            <p>
+              Breathing, eye and memory games with points and streaks — a reason to open the app every day.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="ps">
+        <div class="eyebrow">Problem → Solution</div>
+        <h2>Every pain point, solved</h2>
+        <p class="sub">Each problem we found in research maps to a specific design decision in the app.</p>
+        <div class="ps">
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Users switch between 3–4 apps for doctor, lab and pharmacy.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                One app with four modules: Consult, Lab, Pharmacy and Play, always one tap away in the bottom
+                bar.
+              </p>
+              <em>Screen: Home dashboard</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Booking tests for each family member means repeating the whole flow.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                Multi-patient cart: tick family members per test, then pick one slot, one address and pay
+                once.
+              </p>
+              <em>Screens: Select Patient Profile, Lab Cart Review</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Typing the same address, details and payment every time.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                Family members, saved addresses and payment methods are stored once in the profile and reused
+                everywhere.
+              </p>
+              <em>Screens: Create Account, Profile</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Lab reports are full of numbers nobody understands.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                AI summary in plain language, colour-coded normal and high ranges, and a “Consult doctor about
+                report” button.
+              </p>
+              <em>Screen: Lab Test Report Detail</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Users are unsure about the total cost until the last step.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                A sticky price and button bar on every step, a clear bill summary, and a free cancellation
+                note near payment.
+              </p>
+              <em>Screens: Checkout & Payment, Slot & Address</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>No idea when the lab person will arrive.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>
+                Live tracking timeline with the phlebotomist’s name, rating, and Call and Message buttons.
+              </p>
+              <em>Screen: Sample Collection Tracking</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Users feel nervous and unprepared before a video consult.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>A preparation checklist plus a waiting room with camera and mic checks and report upload.</p>
+              <em>Screens: Appointment Confirmed, Waiting Room</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>Patients forget to take their medicines.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>Medicine reminders on the home screen with “Mark as taken” and “Snooze”.</p>
+              <em>Screen: Home dashboard</em>
+            </div>
+          </div>
+          <div class="row">
+            <div class="pb">
+              <small>Problem</small>
+              <p>No reason to open a health app until you are sick.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="sl">
+              <small>Solution</small>
+              <p>Play & Wellness offers short health games and videos with points and streaks.</p>
+              <em>Screens: Play & Wellness, Box Breathing</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="product">
+        <div class="eyebrow">04 · Design</div>
+        <h2>The product</h2>
+        <p class="sub">Every flow ends with a clear next action. Price and CTA stay pinned at the bottom.</p>
+        <div class="flow">
+          <div>
+            <h3>Home & Profile</h3>
+            <p class="steps">
+              Vitals · medicine reminder · next consult · reports · family & payments saved once
+            </p>
+          </div>
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-01.jpg" alt="Home dashboard" loading="lazy" />
+              <figcaption>Home dashboard</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-04.jpg" alt="Profile" loading="lazy" />
+              <figcaption>Profile</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flow">
+          <div>
+            <h3>Doctor consult</h3>
+            <p class="steps"><i>Find</i> → trust signals → slot → pay → waiting room → follow-up</p>
+          </div>
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-05.jpg" alt="Doctor Appointment Booking" loading="lazy" />
+              <figcaption>Doctor Appointment Booking</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-03.jpg" alt="Doctor Profile & Slot Selection" loading="lazy" />
+              <figcaption>Doctor Profile & Slot Selection</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-06.jpg" alt="Appointment Checkout & Payment" loading="lazy" />
+              <figcaption>Appointment Checkout & Payment</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-07.jpg" alt="Appointment Confirmed" loading="lazy" />
+              <figcaption>Appointment Confirmed</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-08.jpg" alt="Video Consultation Waiting Room" loading="lazy" />
+              <figcaption>Video Consultation Waiting Room</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-09.jpg" alt="Doctor Follow-Up Booking" loading="lazy" />
+              <figcaption>Doctor Follow-Up Booking</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-10.jpg" alt="Follow-Up Confirmation" loading="lazy" />
+              <figcaption>Follow-Up Confirmation</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flow">
+          <div>
+            <h3>Family lab tests</h3>
+            <p class="steps"><i>Pick tests</i> → tick patients → cart → slot → live tracking → easy report</p>
+          </div>
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-11.jpg" alt="Lab Tests & Multi-Patient Booking" loading="lazy" />
+              <figcaption>Lab Tests & Multi-Patient Booking</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-12.jpg" alt="Lab Test Details" loading="lazy" />
+              <figcaption>Lab Test Details</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-13.jpg" alt="Select Patient Profile" loading="lazy" />
+              <figcaption>Select Patient Profile</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-14.jpg" alt="Lab Cart Review" loading="lazy" />
+              <figcaption>Lab Cart Review</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-15.jpg" alt="Slot, Address & Payment" loading="lazy" />
+              <figcaption>Slot, Address & Payment</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-16.jpg" alt="Lab Booking Confirmation" loading="lazy" />
+              <figcaption>Lab Booking Confirmation</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-17.jpg" alt="Sample Collection Tracking" loading="lazy" />
+              <figcaption>Sample Collection Tracking</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-02.jpg" alt="Lab Test Report Detail" loading="lazy" />
+              <figcaption>Lab Test Report Detail</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flow">
+          <div>
+            <h3>Pharmacy</h3>
+            <p class="steps">Past orders · pill dosage · quick reorder</p>
+          </div>
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-18.jpg" alt="Pharmacy Order History" loading="lazy" />
+              <figcaption>Pharmacy Order History</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-19.jpg" alt="Pharmacy Order & Pill Details" loading="lazy" />
+              <figcaption>Pharmacy Order & Pill Details</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-20.jpg" alt="Pharmacy Cart & Checkout" loading="lazy" />
+              <figcaption>Pharmacy Cart & Checkout</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-21.jpg" alt="Pharmacy Order Confirmed" loading="lazy" />
+              <figcaption>Pharmacy Order Confirmed</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="flow">
+          <div>
+            <h3>Play & Wellness</h3>
+            <p class="steps">Videos · micro-therapy games · points & streaks</p>
+          </div>
+          <div class="strip">
+            <figure>
+              <img src="assets/healthpulse-22.jpg" alt="Play & Wellness" loading="lazy" />
+              <figcaption>Play & Wellness</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-23.jpg" alt="Games Playing" loading="lazy" />
+              <figcaption>Games Playing</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-24.jpg" alt="Memory & Focus Grid" loading="lazy" />
+              <figcaption>Memory & Focus Grid</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/healthpulse-25.jpg" alt="Box Breathing" loading="lazy" />
+              <figcaption>Box Breathing</figcaption>
+            </figure>
+          </div>
+        </div>
+        <h3 style="margin-top: 48px">Visual system</h3>
+        <p class="steps">
+          Teal for trust, mint for success, red only for warnings. Large targets for older users.
+        </p>
+        <div class="sw">
+          <span style="background: #0f6e74">Primary</span><span style="background: #1f8a8a">Accent</span
+          ><span style="background: #9ee0d4; color: #0b1a1c">Mint</span
+          ><span style="background: #f2f7f7; color: #0b1a1c; border: 1px solid #e4ecec">Surface</span
+          ><span style="background: #c62828">Alert</span>
+        </div>
+        <h3 style="margin-top: 40px">Onboarding</h3>
+        <div class="strip">
+          <figure>
+            <img src="assets/healthpulse-26.jpg" alt="Frame 1" loading="lazy" />
+            <figcaption>Splash</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/healthpulse-27.jpg" alt="Frame 2" loading="lazy" />
+            <figcaption>Role select</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/healthpulse-28.jpg" alt="Login" loading="lazy" />
+            <figcaption>Login</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/healthpulse-29.jpg" alt="Create Account" loading="lazy" />
+            <figcaption>Create Account</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="test">
+        <div class="eyebrow">05 · Test</div>
+        <h2>Validation & next steps</h2>
+        <div class="bento">
+          <div class="card">
+            <h3>Task</h3>
+            <p>“Book a CBC test for you and your daughter.”</p>
+          </div>
+          <div class="card">
+            <h3>Target</h3>
+            <p>Under 2 minutes, no help needed.</p>
+          </div>
+          <div class="card">
+            <h3>Next</h3>
+            <p>Accessibility check, Tamil/Hindi, doctor dashboard.</p>
+          </div>
+        </div>
+      </section>
+      <footer>Designed by Devi Meenakshi · HealthPulse 2026</footer>
+    </div>
+  </body>
+</html>

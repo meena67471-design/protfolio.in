@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>LearnLoop: UX Case Study</title>
+    <meta
+      name="claude:search"
+      content="UX/UI case study for LearnLoop, a bite-sized bilingual (English and Tamil) mobile learning app for students. Covers the problem, competitor audit, proto-personas, user flow, six app screens, design system and a usability testing plan. Portfolio page with a navy, blue and highlighter-yellow look, similar to a study notebook."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="learnloop.css" />
+    <link rel="icon" href="favicon.ico" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <symbol id="ic-home" viewBox="0 0 24 24">
+          <path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
+        </symbol>
+        <symbol id="ic-book" viewBox="0 0 24 24">
+          <path d="M4 4h6a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h7z" />
+        </symbol>
+        <symbol id="ic-chart" viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6" /></symbol>
+        <symbol id="ic-trophy" viewBox="0 0 24 24">
+          <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3" />
+        </symbol>
+        <symbol id="ic-flame" viewBox="0 0 24 24">
+          <path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-3 2-5 5-5 8-1-1-2-2-2-4-2 2-3 4-3 6 0 4 3 7 7 7z" />
+        </symbol>
+        <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></symbol>
+        <symbol id="ic-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></symbol>
+        <symbol id="ic-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></symbol>
+        <symbol id="ic-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></symbol>
+        <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z" /></symbol>
+        <symbol id="ic-target" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="12" r="5" />
+          <circle cx="12" cy="12" r="1" />
+        </symbol>
+        <symbol id="ic-laptop" viewBox="0 0 24 24">
+          <rect x="4" y="5" width="16" height="11" rx="2" />
+          <path d="M2 20h20" />
+        </symbol>
+        <symbol id="ic-sprout" viewBox="0 0 24 24">
+          <path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z" />
+        </symbol>
+        <symbol id="ic-cap" viewBox="0 0 24 24">
+          <path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5" />
+        </symbol>
+        <symbol id="ic-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" /></symbol>
+        <symbol id="ic-snow" viewBox="0 0 24 24"><path d="M12 2v20M3 7l18 10M21 7L3 17" /></symbol>
+        <symbol id="ic-lock" viewBox="0 0 24 24">
+          <rect x="5" y="11" width="14" height="10" rx="2" />
+          <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+        </symbol>
+        <symbol id="ic-bell" viewBox="0 0 24 24">
+          <path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4" />
+        </symbol>
+        <symbol id="ic-medal" viewBox="0 0 24 24">
+          <circle cx="12" cy="9" r="6" />
+          <path d="M8 14l-2 8 6-3 6 3-2-8" />
+        </symbol>
+      </defs>
+    </svg>
+    <nav>
+      <div class="w">
+        <a
+          href="index.html?category=case-studies#work"
+          class="back"
+          style="font-weight: 700; color: var(--ink)"
+          >&larr; Portfolio</a
+        ><b>LearnLoop</b><a href="#problem">Problem</a><a href="#research">Research</a
+        ><a href="#solution">Solution</a><a href="#ui">UI screens</a><a href="#system">Design system</a
+        ><a href="#test">Testing</a>
+      </div>
+    </nav>
+    <div class="w hero">
+      <div>
+        <h1>Learn in small steps. <mark>Keep going.</mark></h1>
+        <p>
+          LearnLoop is a mobile app that turns studying into a short daily habit, with quick lessons, instant
+          quiz feedback and lessons in English and Tamil.
+        </p>
+        <dl>
+          <dt>Role</dt>
+          <dd>UX/UI designer</dd>
+          <dt>Platform</dt>
+          <dd>Android and iOS</dd>
+          <dt>Tools</dt>
+          <dd>Figma</dd>
+        </dl>
+      </div>
+      <div class="stage" id="hp"></div>
+    </div>
+    <div class="w">
+      <section id="problem">
+        <h2>Students start courses and quit</h2>
+        <p class="sub">
+          Free videos and big courses are everywhere, yet many students stop after a few days. The reasons are
+          usually the same: sessions are long, there is no plan, nobody tells you if you are right, and
+          content often assumes strong English.
+        </p>
+        <div class="g">
+          <div class="c y">
+            <h3>Long sessions</h3>
+            <p>Hour-long videos don’t fit into a school or college day.</p>
+          </div>
+          <div class="c y">
+            <h3>No direction</h3>
+            <p>Students don’t know what to study today, so they study nothing.</p>
+          </div>
+          <div class="c y">
+            <h3>No feedback</h3>
+            <p>Watching feels like learning until the exam shows it wasn’t.</p>
+          </div>
+          <div class="c y">
+            <h3>Language barrier</h3>
+            <p>Tamil-medium students must decode English first, then the concept.</p>
+          </div>
+        </div>
+        <div class="note">The four points above come from secondary research and my own audit.</div>
+      </section>
+
+      <section id="research">
+        <h2>Research</h2>
+        <p class="sub">
+          I started with what already exists. I audited four ways students learn today and looked for the gap.
+        </p>
+        <div class="tb">
+          <table>
+            <tr>
+              <th>Option</th>
+              <th>Does well</th>
+              <th>Falls short</th>
+            </tr>
+            <tr>
+              <td><b>Duolingo</b></td>
+              <td>Tiny daily lessons, streaks, instant feedback</td>
+              <td>Built for languages, not school or exam subjects</td>
+            </tr>
+            <tr>
+              <td><b>Khan Academy</b></td>
+              <td>Free, clear explanations, practice questions</td>
+              <td>Little daily-habit design and no personal study plan</td>
+            </tr>
+            <tr>
+              <td><b>BYJU’S / Unacademy</b></td>
+              <td>Full syllabus and structure</td>
+              <td>Video-led and long sessions, heavy for casual daily use</td>
+            </tr>
+            <tr>
+              <td><b>YouTube</b></td>
+              <td>Free and covers everything</td>
+              <td>No plan, no quiz, easy to get distracted</td>
+            </tr>
+          </table>
+        </div>
+        <p class="sub" style="margin-top: 18px">
+          <b>Opportunity:</b> nobody combines bite-sized lessons, a daily plan, explained quizzes and Tamil
+          support in one calm app.
+        </p>
+
+        <h3 style="margin-top: 44px">Proto-personas</h3>
+        <div class="g">
+          <div class="c">
+            <h3>Kavya, 19, B.Sc. student</h3>
+            <p>
+              <b>Goal:</b> keep up with her syllabus next to college.<br /><b>Habit:</b> studies on her phone
+              in 15-minute gaps, mostly at night.<br /><b>Pain:</b> starts courses with energy, loses track in
+              a week.
+            </p>
+          </div>
+          <div class="c">
+            <h3>Arun, 16, Class 11, Tamil medium</h3>
+            <p>
+              <b>Goal:</b> understand science without translating in his head.<br /><b>Habit:</b> shares a
+              phone, careful with mobile data.<br /><b>Pain:</b> English-only explanations and no one to ask.
+            </p>
+          </div>
+        </div>
+        <div class="note">
+          These are proto-personas based on secondary research and assumptions, and I would validate them with
+          interviews in the next phase.
+        </div>
+
+        <h3 style="margin-top: 44px">Empathy map for Kavya (hypotheses)</h3>
+        <div class="g">
+          <div class="c">
+            <h3>Thinks</h3>
+            <p>“If I miss a day, the streak is gone, so why bother?”</p>
+          </div>
+          <div class="c">
+            <h3>Feels</h3>
+            <p>Guilty about unfinished courses, short on time.</p>
+          </div>
+          <div class="c">
+            <h3>Does</h3>
+            <p>Saves videos “for later” and rarely returns.</p>
+          </div>
+          <div class="c">
+            <h3>Needs</h3>
+            <p>A clear daily target she can finish in 20 minutes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="solution">
+        <h2>Defining the problem</h2>
+        <div class="c y" style="margin-top: 16px">
+          <p style="color: var(--ink); font-size: 20px">
+            Students who study in short, irregular gaps need a clear daily plan with quick feedback, in the
+            language they think in, because long unguided courses make them quit.
+          </p>
+        </div>
+        <div class="g">
+          <div class="c">
+            <h3>How might we</h3>
+            <p>make one study session fit into 10 minutes?</p>
+          </div>
+          <div class="c">
+            <h3>How might we</h3>
+            <p>show students instantly why an answer is right or wrong?</p>
+          </div>
+          <div class="c">
+            <h3>How might we</h3>
+            <p>keep students motivated without making them feel guilty?</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 44px">Design principles</h3>
+        <div class="g">
+          <div class="c y">
+            <h3>Small steps</h3>
+            <p>Every lesson is 5 to 10 minutes and ends with a visible win.</p>
+          </div>
+          <div class="c y">
+            <h3>Explain, don’t judge</h3>
+            <p>A wrong answer gets a reason, not just a red cross.</p>
+          </div>
+          <div class="c y">
+            <h3>Kind motivation</h3>
+            <p>Streak freezes and gentle reminders, never shame.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 44px">Core user flow</h3>
+        <div class="fl">
+          <span>Pick goal and time</span><span>Get today’s plan</span><span>Learn one card</span
+          ><span>Quick quiz</span><span>See why</span><span>Streak and progress</span>
+        </div>
+
+        <h3 style="margin-top: 44px">Problem and solution</h3>
+        <div class="row">
+          <div class="a"><small>Problem</small>Long videos don’t fit into a busy day.</div>
+          <div class="b">
+            <small>Solution</small>5 to 10 minute lesson cards with a progress bar, so one session is always
+            finishable.
+          </div>
+        </div>
+        <div class="row">
+          <div class="a"><small>Problem</small>Students don’t know what to study today.</div>
+          <div class="b">
+            <small>Solution</small>A daily plan built from the goal and the minutes chosen in onboarding.
+          </div>
+        </div>
+        <div class="row">
+          <div class="a"><small>Problem</small>Wrong answers teach nothing.</div>
+          <div class="b">
+            <small>Solution</small>Quiz feedback with a short “Why?” explanation after every answer.
+          </div>
+        </div>
+        <div class="row">
+          <div class="a"><small>Problem</small>English-only content excludes Tamil-medium students.</div>
+          <div class="b">
+            <small>Solution</small>An EN / தமிழ் switch on every lesson card, no restart needed.
+          </div>
+        </div>
+        <div class="row">
+          <div class="a"><small>Problem</small>Missing one day breaks motivation.</div>
+          <div class="b">
+            <small>Solution</small>Streak freeze, weekly progress and friendly leaderboards instead of
+            all-or-nothing streaks.
+          </div>
+        </div>
+      </section>
+
+      <section id="ui">
+        <h2>The app</h2>
+        <p class="sub">Six key screens. Each one answers a problem found above.</p>
+        <div class="gal">
+          <figure>
+            <div class="dev" id="s-onb">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="rw" style="height: 44px">
+                      <svg class="i" style=""><use href="#ic-back" /></svg>
+                      <div class="bar" style="flex: 1"><i style="width: 50%"></i></div>
+                      <span class="mu sm">1 of 2</span>
+                    </div>
+                    <div class="h1" style="margin-top: 22px">What do you want to learn?</div>
+                    <p class="mu" style="margin: 8px 0 10px">We’ll build your daily plan around it.</p>
+                    <div class="crd rw opt">
+                      <div class="ic">
+                        <svg class="i" style=""><use href="#ic-cap" /></svg>
+                      </div>
+                      <div style="flex: 1">
+                        <b>Board exams</b>
+                        <div class="mu sm">Class 10, 11 and 12</div>
+                      </div>
+                    </div>
+                    <div class="crd rw opt sel">
+                      <div class="ic">
+                        <svg class="i" style=""><use href="#ic-target" /></svg>
+                      </div>
+                      <div style="flex: 1">
+                        <b>Competitive exams</b>
+                        <div class="mu sm">NEET, JEE, TNPSC</div>
+                      </div>
+                      <svg class="i ck" style=""><use href="#ic-check" /></svg>
+                    </div>
+                    <div class="crd rw opt">
+                      <div class="ic">
+                        <svg class="i" style=""><use href="#ic-laptop" /></svg>
+                      </div>
+                      <div style="flex: 1">
+                        <b>A new skill</b>
+                        <div class="mu sm">Coding, design, languages</div>
+                      </div>
+                    </div>
+                    <div class="crd rw opt">
+                      <div class="ic">
+                        <svg class="i" style=""><use href="#ic-sprout" /></svg>
+                      </div>
+                      <div style="flex: 1">
+                        <b>Just curious</b>
+                        <div class="mu sm">Explore at your own pace</div>
+                      </div>
+                    </div>
+                    <b style="display: block; margin: 20px 0 10px">Time per day</b>
+                    <div class="seg">
+                      <span>10 min</span><span class="on">20 min</span><span>30 min</span>
+                    </div>
+                  </div>
+                  <div class="bot"><div class="btn">Build my plan</div></div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Onboarding</b>Two questions only, so a student reaches the first lesson in under a minute.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="dev" id="s-home">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="rw" style="height: 60px; margin-top: 6px">
+                      <div class="av">K</div>
+                      <div style="flex: 1">
+                        <div class="mu sm">Good evening</div>
+                        <b style="font-size: 19px">Hi, Kavya</b>
+                      </div>
+                      <span class="pill" style="background: #fff1d6; color: #b45309"
+                        ><svg class="i" style="fill: #f97316; stroke: #f97316; width: 18px; height: 18px">
+                          <use href="#ic-flame" /></svg
+                        >12</span
+                      >
+                      <div class="bell">
+                        <svg class="i" style=""><use href="#ic-bell" /></svg>
+                      </div>
+                    </div>
+                    <div class="hero2">
+                      <div class="sm" style="opacity: 0.85">Continue learning</div>
+                      <div class="dsp" style="font-size: 23px; margin: 4px 0 14px">
+                        Photosynthesis: light reactions
+                      </div>
+                      <div class="bar" style="background: #ffffff44">
+                        <i style="width: 60%; background: #fff"></i>
+                      </div>
+                      <div class="rw" style="justify-content: space-between; margin-top: 14px">
+                        <span class="sm" style="opacity: 0.85">Lesson 3 of 5, 6 min</span
+                        ><span class="wb">Resume</span>
+                      </div>
+                    </div>
+                    <div class="rw" style="justify-content: space-between; margin: 24px 0 4px">
+                      <b style="font-size: 19px">Today’s plan</b><span class="mu sm">2 of 3 done</span>
+                    </div>
+                    <div class="crd rw" style="margin-top: 10px; padding: 14px 16px">
+                      <span class="tk d"
+                        ><svg class="i" style=""><use href="#ic-check" /></svg
+                      ></span>
+                      <div style="flex: 1">
+                        <b>Cell structure</b>
+                        <div class="mu sm">5 min</div>
+                      </div>
+                      <svg class="i" style="color: #8a96aa"><use href="#ic-chev" /></svg>
+                    </div>
+                    <div class="crd rw" style="margin-top: 10px; padding: 14px 16px">
+                      <span class="tk d"
+                        ><svg class="i" style=""><use href="#ic-check" /></svg
+                      ></span>
+                      <div style="flex: 1">
+                        <b>Cells quiz</b>
+                        <div class="mu sm">3 min</div>
+                      </div>
+                      <svg class="i" style="color: #8a96aa"><use href="#ic-chev" /></svg>
+                    </div>
+                    <div class="crd rw" style="margin-top: 10px; padding: 14px 16px">
+                      <span class="tk"></span>
+                      <div style="flex: 1">
+                        <b>Light reactions</b>
+                        <div class="mu sm">6 min</div>
+                      </div>
+                      <svg class="i" style="color: #8a96aa"><use href="#ic-chev" /></svg>
+                    </div>
+                  </div>
+                  <div class="tab">
+                    <div class="on">
+                      <svg class="i" style=""><use href="#ic-home" /></svg>Home
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-book" /></svg>Learn
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-chart" /></svg>Progress
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-trophy" /></svg>Rewards
+                    </div>
+                  </div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Home</b>One main action: continue. The plan shows exactly what “done for today” means.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="dev" id="s-lesson">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="rw" style="height: 44px; gap: 12px">
+                      <svg class="i" style=""><use href="#ic-x" /></svg>
+                      <div class="rw" style="flex: 1; gap: 5px">
+                        <i class="sgm on"></i><i class="sgm on"></i><i class="sgm on"></i><i class="sgm"></i
+                        ><i class="sgm"></i>
+                      </div>
+                      <div class="lang"><span class="on">EN</span><span>தமிழ்</span></div>
+                    </div>
+                    <div class="ill">
+                      <svg viewBox="0 0 350 200" width="100%" height="100%">
+                        <circle cx="70" cy="62" r="26" fill="#ffd84d" />
+                        <path
+                          d="M70 22v-8M70 102v8M30 62h-8M110 62h8M42 34l-6-6M98 90l6 6M98 34l6-6M42 90l-6 6"
+                          stroke="#ffd84d"
+                          stroke-width="5"
+                          stroke-linecap="round"
+                        />
+                        <path d="M150 170C150 90 220 60 300 70C300 140 240 175 150 170Z" fill="#1f9d73" />
+                        <path
+                          d="M165 160C200 120 240 100 285 82"
+                          stroke="#bff0dd"
+                          stroke-width="3"
+                          fill="none"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M100 150c-8 12-12 18-12 24a12 12 0 0 0 24 0c0-6-4-12-12-24z"
+                          fill="#5aa9ff"
+                        />
+                        <circle cx="290" cy="35" r="17" fill="#fff" />
+                        <text
+                          x="290"
+                          y="40"
+                          font-size="14"
+                          font-weight="700"
+                          text-anchor="middle"
+                          fill="#1f9d73"
+                        >
+                          O₂
+                        </text>
+                        <circle cx="250" cy="26" r="8" fill="#ffffffaa" />
+                      </svg>
+                    </div>
+                    <div class="h1" style="font-size: 30px; margin-top: 22px">Light reactions</div>
+                    <p class="mu" style="font-size: 17px; margin-top: 8px">
+                      Sunlight hits chlorophyll inside the leaf and splits water. This releases oxygen and
+                      stores energy for the next step.
+                    </p>
+                    <div class="rem">
+                      <div class="sm mu">Remember</div>
+                      <div class="dsp" style="font-size: 21px">Light in, oxygen out.</div>
+                    </div>
+                  </div>
+                  <div class="bot">
+                    <div class="btn">Got it</div>
+                    <div class="rw ask">
+                      <svg class="i" style=""><use href="#ic-chat" /></svg>Ask a doubt
+                    </div>
+                  </div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Lesson card</b>Short text, one visual, one memory hook. The language switch is always one tap
+              away in the header.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="dev" id="s-quiz">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="rw" style="height: 44px; gap: 12px">
+                      <svg class="i" style=""><use href="#ic-x" /></svg>
+                      <div class="bar" style="flex: 1"><i style="width: 80%"></i></div>
+                    </div>
+                    <div class="mu sm" style="margin-top: 16px">Question 4 of 5</div>
+                    <div class="h1" style="font-size: 25px; margin: 6px 0 14px">
+                      Which gas is released in the light reactions?
+                    </div>
+                    <div class="o2">Carbon dioxide</div>
+                    <div class="o2 ok">
+                      Oxygen<svg class="i" style=""><use href="#ic-check" /></svg>
+                    </div>
+                    <div class="o2 no">
+                      Nitrogen<svg class="i" style=""><use href="#ic-x" /></svg>
+                    </div>
+                    <div class="crd" style="margin-top: 18px">
+                      <div class="rw" style="gap: 8px">
+                        <span class="tk d" style="width: 24px; height: 24px"
+                          ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                        ><b>Why oxygen?</b>
+                      </div>
+                      <p class="mu" style="margin-top: 6px">
+                        Water splits in this step, so oxygen is released. Nitrogen isn’t part of
+                        photosynthesis.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bot"><div class="btn">Next question</div></div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Quiz feedback</b>Colour plus icon plus a reason, so feedback works for colour-blind students
+              too.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="dev" id="s-prog">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="h1" style="margin-top: 14px">Your progress</div>
+                    <div class="seg" style="margin-top: 14px">
+                      <span class="on">Week</span><span>Month</span>
+                    </div>
+                    <div class="crd" style="margin-top: 16px">
+                      <div class="rw" style="justify-content: space-between">
+                        <div>
+                          <div class="mu sm">Study time</div>
+                          <div class="dsp" style="font-size: 34px">3h 20m</div>
+                        </div>
+                        <span class="pill" style="background: #e7f7f1; color: #0f6b4d">+25%</span>
+                      </div>
+                      <div class="bars">
+                        <i class="" style="height: 40%"></i><i class="" style="height: 70%"></i
+                        ><i class="" style="height: 55%"></i><i class="on" style="height: 100%"></i
+                        ><i class="" style="height: 30%"></i><i class="" style="height: 80%"></i
+                        ><i class="" style="height: 60%"></i>
+                      </div>
+                      <div class="bl">
+                        <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span
+                        ><span>S</span>
+                      </div>
+                    </div>
+                    <b style="display: block; margin: 22px 0 0; font-size: 19px">Topics</b>
+                    <div class="tp">
+                      <div class="rw" style="justify-content: space-between">
+                        <b>Cells</b><span class="sm" style="">92%</span>
+                      </div>
+                      <div class="bar" style="margin-top: 8px">
+                        <i style="width: 92%; background: #1f9d73"></i>
+                      </div>
+                    </div>
+                    <div class="tp">
+                      <div class="rw" style="justify-content: space-between">
+                        <b>Genetics</b><span class="sm" style="">78%</span>
+                      </div>
+                      <div class="bar" style="margin-top: 8px">
+                        <i style="width: 78%; background: #2f5bea"></i>
+                      </div>
+                    </div>
+                    <div class="tp">
+                      <div class="rw" style="justify-content: space-between">
+                        <b>Photosynthesis</b
+                        ><span class="sm" style="color: #b45309; font-weight: 700">41% Needs practice</span>
+                      </div>
+                      <div class="bar" style="margin-top: 8px">
+                        <i style="width: 41%; background: #f59e0b"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="bot" style="bottom: 100px"><div class="btn">Practise weak topics</div></div>
+                  <div class="tab">
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-home" /></svg>Home
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-book" /></svg>Learn
+                    </div>
+                    <div class="on">
+                      <svg class="i" style=""><use href="#ic-chart" /></svg>Progress
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-trophy" /></svg>Rewards
+                    </div>
+                  </div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Progress</b>Weak topics turn into one tap of practice, so the dashboard leads to action.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="dev" id="s-rew">
+              <div class="vp">
+                <div class="scr">
+                  <div class="st">
+                    <span>9:41</span><span>5G<i class="ba"></i></span>
+                  </div>
+                  <div class="pad">
+                    <div class="h1" style="margin-top: 14px">Streak</div>
+                    <div class="crd" style="margin-top: 14px; text-align: center; padding: 18px">
+                      <div>
+                        <svg class="i" style="width: 44px; height: 44px; fill: #f97316; stroke: #f97316">
+                          <use href="#ic-flame" />
+                        </svg>
+                      </div>
+                      <div class="dsp" style="font-size: 40px">12 days</div>
+                      <div class="mu sm">Longest streak: 18 days</div>
+                      <div class="wk">
+                        <div>
+                          <span class="dd on"
+                            ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                          >M
+                        </div>
+                        <div>
+                          <span class="dd on"
+                            ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                          >T
+                        </div>
+                        <div>
+                          <span class="dd on"
+                            ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                          >W
+                        </div>
+                        <div>
+                          <span class="dd on"
+                            ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                          >T
+                        </div>
+                        <div>
+                          <span class="dd on"
+                            ><svg class="i" style=""><use href="#ic-check" /></svg></span
+                          >F
+                        </div>
+                        <div><span class="dd"></span>S</div>
+                        <div><span class="dd"></span>S</div>
+                      </div>
+                      <div class="frz">
+                        <svg class="i" style="width: 18px; height: 18px"><use href="#ic-snow" /></svg>1 streak
+                        freeze left
+                      </div>
+                    </div>
+                    <b style="display: block; margin: 20px 0 10px; font-size: 19px">Badges</b>
+                    <div class="rw" style="gap: 12px">
+                      <div class="bd">
+                        <svg class="i" style="width: 32px; height: 32px; color: #e0a100">
+                          <use href="#ic-medal" />
+                        </svg>
+                      </div>
+                      <div class="bd">
+                        <svg class="i" style="width: 32px; height: 32px; color: #2f5bea">
+                          <use href="#ic-bolt" />
+                        </svg>
+                      </div>
+                      <div class="bd">
+                        <svg class="i" style="width: 32px; height: 32px; color: #1f9d73">
+                          <use href="#ic-cap" />
+                        </svg>
+                      </div>
+                      <div class="bd">
+                        <svg class="i" style="width: 32px; height: 32px; color: #c1c9d8">
+                          <use href="#ic-lock" />
+                        </svg>
+                      </div>
+                    </div>
+                    <b style="display: block; margin: 20px 0 2px; font-size: 19px">Friends this week</b>
+                    <div class="crd rw fr">
+                      <span class="rk">1</span>
+                      <div class="av2">D</div>
+                      <b style="flex: 1">Divya</b><span class="mu">420 XP</span>
+                    </div>
+                    <div class="crd rw fr me">
+                      <span class="rk">2</span>
+                      <div class="av2">Y</div>
+                      <b style="flex: 1">You</b><span class="mu">390 XP</span>
+                    </div>
+                    <div class="crd rw fr">
+                      <span class="rk">3</span>
+                      <div class="av2">A</div>
+                      <b style="flex: 1">Arun</b><span class="mu">310 XP</span>
+                    </div>
+                  </div>
+                  <div class="tab">
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-home" /></svg>Home
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-book" /></svg>Learn
+                    </div>
+                    <div class="">
+                      <svg class="i" style=""><use href="#ic-chart" /></svg>Progress
+                    </div>
+                    <div class="on">
+                      <svg class="i" style=""><use href="#ic-trophy" /></svg>Rewards
+                    </div>
+                  </div>
+                  <div class="hi"></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <b>Rewards</b>A streak freeze protects the habit on a bad day, which keeps motivation kind.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="system">
+        <h2>Design system</h2>
+        <p class="sub">
+          A navy and blue base feels like a school notebook. Highlighter yellow is used only for what matters:
+          streaks, key facts and weak topics. Green and orange-red mark right and wrong, always with an icon.
+        </p>
+        <div class="sw">
+          <span style="background: #10213a">Ink #10213a</span
+          ><span style="background: #2f5bea">Blue #2f5bea</span
+          ><span style="background: #ffd84d; color: #10213a">Highlighter #ffd84d</span
+          ><span style="background: #1f9d73">Correct #1f9d73</span
+          ><span style="background: #e4572e">Wrong #e4572e</span>
+        </div>
+        <div class="demo">
+          <span class="bt">Got it</span><span class="ch">20 min</span
+          ><span class="c" style="padding: 8px 14px"><mark>Light in, oxygen out</mark></span>
+        </div>
+        <p class="sub" style="margin-top: 20px">
+          Type: Bricolage Grotesque for headings and DM Sans for text. Buttons are pills with a minimum 44 px
+          touch height, and every state has an icon or label as well as colour.
+        </p>
+        <h3 style="margin-top: 36px">Design decisions</h3>
+        <div class="g">
+          <div class="c">
+            <h3>20 minutes by default</h3>
+            <p>The most realistic daily target for a busy student, and easy to raise later.</p>
+          </div>
+          <div class="c">
+            <h3>Language per card</h3>
+            <p>Students can read the hard concept in Tamil and the exam term in English.</p>
+          </div>
+          <div class="c">
+            <h3>Streak freeze</h3>
+            <p>Rewards consistency without punishing one missed day.</p>
+          </div>
+          <div class="c">
+            <h3>Explained answers</h3>
+            <p>The “Why?” box turns every quiz into a mini lesson.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="test">
+        <h2>Testing plan</h2>
+        <p class="sub">
+          I would test the prototype with 5 students from school and college, asking each to do three tasks
+          while thinking aloud.
+        </p>
+        <div class="tb">
+          <table>
+            <tr>
+              <th>Task</th>
+              <th>Success measure</th>
+            </tr>
+            <tr>
+              <td>Set up a goal and start the first lesson</td>
+              <td>Done in under 60 seconds without help</td>
+            </tr>
+            <tr>
+              <td>Switch a lesson to Tamil</td>
+              <td>Found the switch within 5 seconds</td>
+            </tr>
+            <tr>
+              <td>Answer a wrong quiz option and explain what the screen told you</td>
+              <td>Student can say why the answer was wrong</td>
+            </tr>
+          </table>
+        </div>
+
+        <h3 style="margin-top: 44px">Next steps</h3>
+        <p class="sub">
+          Offline lessons for slow internet, a doubt-chat with teachers, an accessibility audit, and a parent
+          summary report.
+        </p>
+      </section>
+      <footer>Designed by Devi Meenakshi, 2026</footer>
+    </div>
+    <script src="learnloop.js"></script>
+  </body>
+</html>
